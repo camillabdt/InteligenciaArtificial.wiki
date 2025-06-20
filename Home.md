@@ -1,6 +1,6 @@
 # 🧠 Detecção de Fake News com XAI
 
-![Fake News?](https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmRoaWNld2pxeWIydXVmYzRnaXNidjZhdzJ0b3JvbHd3b2ozZHR3OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/f3iwJFOVOwuy7K6FFw/giphy.gif)
+![Fake News?](https://media.tenor.com/Qp_h7Lx2C1cAAAAj/benjammins-lie.gif)
 
 Este projeto investiga a aplicação de modelos supervisionados na detecção de fake news com explicabilidade via SHAP. Ele foi desenvolvido como parte da disciplina de Inteligência Artificial (UFMS, 2025/1).
 
