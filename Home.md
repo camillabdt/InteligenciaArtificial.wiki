@@ -1,4 +1,4 @@
-##  🕵️ Detecção de Fake News com XAI
+# 🕵️‍♀️💬 Detecção de Fake News com XAI
 
 ![Fake News?](https://media1.tenor.com/m/L6g27PD3pQoAAAAC/donald-trump.gif)
 
